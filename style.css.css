@@ -1,0 +1,79 @@
+* { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+body { margin: 0; background: #f1f5f9; color: #0f172a; padding-bottom: 72px; }
+
+.app-header {
+  background: #0f766e; color: #fff; padding: 14px 16px;
+  display: flex; justify-content: space-between; align-items: center;
+  position: sticky; top: 0; z-index: 10;
+}
+.app-header h1 { margin: 0; font-size: 1.2rem; }
+.subtitle { margin: 2px 0 0; font-size: 0.78rem; opacity: 0.85; }
+
+.container { max-width: 680px; margin: 0 auto; padding: 12px; }
+.tab-section { display: none; }
+.tab-section.active { display: block; }
+
+.search-box { display: flex; gap: 8px; margin-bottom: 12px; }
+.search-box input { flex: 1; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; }
+.search-box select { width: 120px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; }
+
+.card {
+  background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.badge {
+  display: inline-block; padding: 2px 8px; border-radius: 99px;
+  font-size: 0.72rem; font-weight: 600; background: #e0f2fe; color: #0369a1;
+}
+.badge-pack { background: #f3e8ff; color: #7e22ce; margin-left: 4px; }
+
+.meta { font-size: 0.82rem; color: #475569; margin: 4px 0; }
+.prices { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; font-size: 0.82rem; }
+.price-chip { background: #f8fafc; border: 1px solid #e2e8f0; padding: 4px 8px; border-radius: 6px; }
+
+.card-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.qty-ctrl { display: flex; align-items: center; gap: 8px; }
+.qty-btn {
+  width: 34px; height: 34px; border: none; border-radius: 8px;
+  font-size: 1.1rem; font-weight: bold; cursor: pointer;
+}
+.qty-minus { background: #fee2e2; color: #b91c1c; }
+.qty-plus { background: #dcfce7; color: #15803d; }
+
+.med-form, .calc-card, .backup-box {
+  background: #fff; padding: 14px; border-radius: 10px; margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+label { display: block; font-size: 0.8rem; font-weight: 600; margin: 8px 0 4px; color: #334155; }
+input, select { width: 100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 8px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.three-col { grid-template-columns: 1fr 1fr 1fr; }
+
+.btn-primary { background: #0f766e; color: #fff; border: none; padding: 10px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-outline { background: #fff; color: #0f766e; border: 1px solid #0f766e; padding: 8px 12px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-danger { background: #dc2626; color: #fff; border: none; padding: 10px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-whatsapp { background: #16a34a; color: #fff; border: none; padding: 8px 12px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.full-width { width: 100%; margin-top: 10px; }
+.file-label { display: inline-block; text-align: center; margin-left: 8px; }
+
+.zero-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.calc-row { display: flex; gap: 8px; margin-bottom: 8px; }
+.calc-items { margin: 10px 0; border-top: 1px solid #e2e8f0; padding-top: 8px; }
+.calc-item { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px; }
+.calc-summary { background: #f8fafc; padding: 10px; border-radius: 8px; display: flex; justify-content: space-between; }
+.calc-actions { display: flex; gap: 8px; margin-top: 10px; }
+.calc-actions button { flex: 1; }
+.hint { font-size: 0.8rem; color: #64748b; margin-top: -6px; }
+
+.bottom-nav {
+  position: fixed; bottom: 0; left: 0; right: 0; background: #fff;
+  display: flex; border-top: 1px solid #cbd5e1; height: 60px;
+}
+.nav-btn {
+  flex: 1; border: none; background: transparent; font-weight: 600;
+  color: #475569; cursor: pointer; font-size: 0.88rem;
+}
+.nav-btn.active { color: #0f766e; border-top: 3px solid #0f766e; }
+.hidden { display: none !important; }
+.qty-tab { width: auto; padding: 0 8px; font-size: 0.78rem; background: #fef3c7; color: #b45309; }
